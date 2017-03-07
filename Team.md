@@ -6,6 +6,7 @@
 **Pedro Pekkanen** - Programmer / Animator / Level Designer
 
 **Mikko Paappanen** - Sound Engineer / Programmer
+* 040 5888 115 / mikko_paappanen@hotmail.com 
 
 **Vesa Kivistö** - Programmer
 
