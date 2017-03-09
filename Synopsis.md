@@ -1,5 +1,5 @@
 ## Description
-[name] is a co-operative dungeon crawler, in which two players defeat enemies, solve minor puzzles and figure out ways to pass beyond obstacles to progress from floor to floor. The multiplayer would be only local, with both of the players able to control their characters with just the keyboard and mouse. The game will be presented 
+[name] is a co-operative dungeon crawler, in which two players defeat enemies, solve minor puzzles and figure out ways to pass beyond obstacles to progress from floor to floor. The multiplayer would be only local, with both of the players able to control their characters with just the keyboard and mouse. The game will be presented in a top-down angle.
 
 The different features and abilities between the two players' characters force them to co-operate and communicate in order to progress. Player 1's character is a durable bruiser capable of combat and manipulating physical objects, while player 2's character is frail, but able to move through and over obstacles, while aiding player 1 with abilities such as light emission, possessing objects and enemies, and magic deflection.
 
