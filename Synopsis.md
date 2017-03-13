@@ -5,9 +5,11 @@ The different features and abilities between the two players' characters force t
 
 The dungeon floors will be procedurally generated, and will feature some resting floors with regular intervals, in which the player can buy and sell items, as well as catch their breath for a while. The fluid world generation would be accompanied by dynamic sound track, fluently adjusting to different situations within the game. The game would also feature a perk-based level-up system, offering the player a choice between a handful of small boosts after progressing far enough. 
 ## Game Development
+The concept for the game sprung to life from mutual interest of the team members, and the will to create a game in the beloved genre in an unique way. The team agrees the priority should be on making the game atmospheric and mechanically sound, while content creation takes a back seat in the development process. 
 ## Target Group
+The foremost target group is existing fans of the rogue-like dungeon crawler games, as well as fans of cooperative multiplayer games. The team also wants to create a game they would like to play themselves. 
 
 ## Methods
 The game will be primarily made with Unity. Adobe design programs such as Illustrator and Photoshop will be utilized in the graphics production, to make the sprites and textures. Cubase 7 will be utilized for sound and music. 
 
-Our team consists of six people, that consist of four programmers, one designer/artist, and a sound designer.
+Our team consists of six people, that consist of four programmers, one designer/artist, and a sound designer. 
