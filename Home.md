@@ -1,4 +1,1 @@
-Welcome to the game-development-project-2017-deadplay wiki!
-
- we gun maek teh best dungun cruwl multiplyr evuh 
-is gun be cald morbituary
+Welcome to Deadplay wiki, home of Morbituary, the greatest poc of a dungeon crawler in 2017.
