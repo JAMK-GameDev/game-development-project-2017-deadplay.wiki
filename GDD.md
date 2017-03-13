@@ -104,3 +104,80 @@ A camera sees the whole level from above and displays it on a small screen in th
 
 ### Extension Features
 The map is abstracted as a sum of nodes which are connected by lines. The player is represented as colored elements in the graph.
+
+# Enemies
+Enemies follow a tier system, similar to weapons and chests.
+
+* Rat
+Tier 1 enemy. Attacks in groups. Easy to kill. 
+
+* Slime
+Tier 1 enemy. A durable gelatinous blob that comes in a variety of colors.
+
+* Skeleton Archer
+Tier 2 enemy. A skeleton wielding a crossbow, attacking from afar. 
+
+* Slime Queen
+Tier 3 enemy. A huge yet regal slime. Spawns smaller slimes, very durable, yet slow.
+
+## Death of enemies
+### Core Features	
+Enemies have no death animation and can drop loot and souls (HP regeneration). Enemies from each tier have a chance of dropping weapons of their corresponding level.
+
+## Enemy AI
+### Enemy AI States 
+[image here]
+### Enemy attributes
+Every enemy possesses the following attributes
+* Type (beast, undead, eldritch)
+* Health
+* Difficulty (the higher the difficulty the less monsters will spawn)
+* Drops (loot table)
+** Drop Chance
+** Item (sword, soul, key)
+* Attacks
+** Range
+** Damage
+** Attack sound
+** Attack speed (frequency)
+* Movement Speed
+* Sounds
+** Idle
+** Moving
+** Warcry (when seeing the player for the first time)
+
+# Gameplay
+## Player Levelling
+## Weapons
+Weapons also feature a tier-system where higher-tier weapons are better than lower-tier ones. Weapons also have limited durability and break after some time.
+
+# Collectables
+
+## Weapons
+### Core Features
+The player only carries different kind of swords/axes/clubs which are ranked by tiers.
+1. Tier 1
+Most common and are dropped regularly by most enemies, but deals little damage.
+2. Tier 2
+The regular weapons, less common than T1.
+3. Tier 3
+Extremely rare and powerful, sometimes with special abilities.
+
+### Extension Features
+On top of swords, other slash-weapons like axes and maces can be found. Hitting high-tier enemies hurts the durability of weapons more than hitting low-tier ones.
+
+## Souls
+### Core Features
+Souls basically serve as health regeneration items, granting health on pickup.
+
+##Items
+###Core Features
+###Extension Features
+* Backpack (more inventory space)
+
+## Inventory	
+### Core Features
+A quick bar for weapons (attack damage). The player can circle through the quick bar to choose which weapon he is currently using.
+The durability of items are displayed on their icon.
+
+
