@@ -108,16 +108,16 @@ The map is abstracted as a sum of nodes which are connected by lines. The player
 # Enemies
 Enemies follow a tier system, similar to weapons and chests.
 
-* Rat
+* Rat -
 Tier 1 enemy. Attacks in groups. Easy to kill. 
 
-* Slime
+* Slime - 
 Tier 1 enemy. A durable gelatinous blob that comes in a variety of colors.
 
-* Skeleton Archer
+* Skeleton Archer - 
 Tier 2 enemy. A skeleton wielding a crossbow, attacking from afar. 
 
-* Slime Queen
+* Slime Queen -
 Tier 3 enemy. A huge yet regal slime. Spawns smaller slimes, very durable, yet slow.
 
 ## Death of enemies
@@ -133,18 +133,18 @@ Every enemy possesses the following attributes
 * Health
 * Difficulty (the higher the difficulty the less monsters will spawn)
 * Drops (loot table)
-⋅⋅* Drop Chance
-⋅⋅* Item (sword, soul, key)
+ * Drop Chance
+ * Item (sword, soul, key)
 * Attacks
-⋅⋅* Range
-⋅⋅* Damage
-⋅⋅* Attack sound
-⋅⋅* Attack speed (frequency)
+ * Range
+ * Damage
+ * Attack sound
+ * Attack speed (frequency)
 * Movement Speed
 * Sounds
-⋅⋅* Idle
-⋅⋅* Moving
-⋅⋅* Warcry (when seeing the player for the first time)
+ * Idle
+ * Moving
+ * Warcry (when seeing the player for the first time)
 
 # Gameplay
 ## Player Levelling
