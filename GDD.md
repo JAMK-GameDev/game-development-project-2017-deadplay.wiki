@@ -157,15 +157,14 @@ Weapons also feature a tier-system where higher-tier weapons are better than low
 ### Core Features
 The player only carries different kind of swords/axes/clubs which are ranked by tiers.
 
-1. Tier 1
+1. Tier 1 -
 Most common and are dropped regularly by most enemies, but deals little damage.
 
-2. Tier 2
+2. Tier 2 -
 The regular weapons, less common than T1.
 
-3. Tier 3
+3. Tier 3 -
 Extremely rare and powerful, sometimes with special abilities.
-
 
 ### Extension Features
 On top of swords, other slash-weapons like axes and maces can be found. Hitting high-tier enemies hurts the durability of weapons more than hitting low-tier ones.
