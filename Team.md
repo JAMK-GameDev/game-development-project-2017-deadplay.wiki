@@ -4,6 +4,7 @@
 **Jussi Vesa** - Programmer / Project Manager
 
 **Pedro Pekkanen** - Programmer / Animator / Level Designer
+* 040 1904497 / pedro.pekkanen@gmail.com
 
 **Mikko Paappanen** - Sound Engineer / Programmer
 * 040 5888 115 / mikko_paappanen@hotmail.com 
