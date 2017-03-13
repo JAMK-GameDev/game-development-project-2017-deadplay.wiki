@@ -2,9 +2,12 @@
 ## Floor Objective
 * Open the door!
 With a switch, key or a rune
+
 * Survive the onslaught
 You must survive waves of incoming enemies for a given time. The generated map is very small
+
 * Destroy the nest
+
 ## Floor Effects
 ### Negative
 *Crawling Darkness
