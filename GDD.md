@@ -170,9 +170,9 @@ On top of swords, other slash-weapons like axes and maces can be found. Hitting 
 ### Core Features
 Souls basically serve as health regeneration items, granting health on pickup.
 
-##Items
-###Core Features
-###Extension Features
+## Items
+### Core Features
+### Extension Features
 * Backpack (more inventory space)
 
 ## Inventory	
