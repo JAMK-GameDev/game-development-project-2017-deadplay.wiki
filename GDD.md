@@ -15,7 +15,6 @@ Everything turns red and enemies deal more damage
 * Treasure Hunt
 Increased chance of high-tier loot.
 Floor effects also feature unique music.
-
 ## Interactable objects
 ### Core Features
 * Chest
