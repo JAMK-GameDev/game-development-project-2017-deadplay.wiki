@@ -10,7 +10,7 @@ You must survive waves of incoming enemies for a given time. The generated map i
 
 ## Floor Effects
 ### Negative
-*Crawling Darkness
+* Crawling Darkness
 Light sources emit half as much light. P2 sees further than usual. 
 
 * Damnation
