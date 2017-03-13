@@ -1,7 +1,7 @@
-**Emmi Kantalainen** - Art Director / Designer / Project Manager
+**Emmi Kantalainen** - Art Director / Designer 
 * 040 842 0315 / seezami@gmail.com
 
-**Jussi Vesa** - Programmer / Vice Project Manager
+**Jussi Vesa** - Programmer / Project Manager
 
 **Pedro Pekkanen** - Programmer / Animator / Level Designer
 
