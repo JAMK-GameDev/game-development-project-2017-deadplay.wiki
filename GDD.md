@@ -126,7 +126,9 @@ Enemies have no death animation and can drop loot and souls (HP regeneration). E
 
 ## Enemy AI
 ### Enemy AI States 
-[image here]
+
+![](http://oi65.tinypic.com/zlvpxz.jpg)
+
 ### Enemy attributes
 Every enemy possesses the following attributes
 * Type (beast, undead, eldritch)
