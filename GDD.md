@@ -113,6 +113,7 @@ Tier 1 enemy. Attacks in groups. Easy to kill.
 
 * Slime - 
 Tier 1 enemy. A durable gelatinous blob that comes in a variety of colors.
+It moves in bursts and charges at the player when he is close. After every action, it pauses for a second.
 
 * Skeleton Archer - 
 Tier 2 enemy. A skeleton wielding a crossbow, attacking from afar. 
