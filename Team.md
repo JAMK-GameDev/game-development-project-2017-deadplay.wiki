@@ -12,6 +12,5 @@
 **Vesa Kivistö** - Programmer
 * 040 751 0037 / kivisto.vesku@gmail.com
 
-**Patrick Plieschnegger** - Programmer
-
-
+**Patrick Plieschnegger** - Programmer / Designer
+* 046 956 8592 / Patrick@Plieschnegger.com
