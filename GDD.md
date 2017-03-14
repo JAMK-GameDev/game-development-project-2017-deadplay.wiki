@@ -17,7 +17,7 @@ Light sources emit half as much light. P2 sees further than usual.
 Everything turns red and enemies deal more damage
 
 ### Positive
-* Treasure Hunt
+* Treasure Hunt:
 Increased chance of high-tier loot.
 
 Floor effects also feature unique music.
