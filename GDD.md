@@ -187,3 +187,6 @@ A quick bar for weapons (attack damage). The player can circle through the quick
 The durability of items are displayed on their icon.
 
 
+# Program Architecture
+## Class Diagram
+![Class Diagram](https://lh3.googleusercontent.com/FGVGoXwVwOqcwQjmjFHUUwr-5VL611uibnp5BEo-7nVvZPeQPWoSwj6dFsj6NsuIipVHQe3WEfDrv2M=w1920-h974-rw)
