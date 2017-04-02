@@ -2,6 +2,7 @@
 * 040 842 0315 / seezami@gmail.com
 
 **Jussi Vesa** - Programmer / Project Manager
+* 040 5264141 / jussi.vesa@gmail.com
 
 **Pedro Pekkanen** - Programmer / Animator / Level Designer
 * 040 1904497 / pedro.pekkanen@gmail.com
