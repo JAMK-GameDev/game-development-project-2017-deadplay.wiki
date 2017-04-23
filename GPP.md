@@ -1,10 +1,14 @@
 # Morbituary
 
+## Game Idea
+
 Morbituary is a co-operative dungeon crawler, in which two players defeat enemies, solve minor puzzles and figure out ways to pass beyond obstacles to progress from floor to floor. The multiplayer would be only local, with both of the players able to control their characters with just the keyboard and mouse. The game will be presented in a top-down angle.
 
-## Overview
+## Introduction
 
-The end goal of this game project is to produce a prototype of a possible end product. The prototype should have most core game mechanics working with one or two levels to test the game. 
+The end goal of this game project is to create a prototype of a possible end product using Unity. The prototype should have most core game mechanics working with one or two levels to test the game (minimum viable product). The goal of this course and project is not to create a finished game that can be launched.
+
+The game prototype should meet the requirements for the game development course. The core game mechanics should be corresponding to our [GDD](GDD) with certain mechanics/features cut out due to the time limits.
 
 ## Project personnel
 
@@ -13,15 +17,17 @@ The end goal of this game project is to produce a prototype of a possible end pr
 | Emmi Kantalainen      | Art Director / Designer                | 040 742 0315 / seezami@gmail.com           |
 | Jussi Vesa            | Programmer / Project Manager           | 040 526 4141 / jussi.vesa@gmail.com        |
 | Pedro Pekkanen        | Programmer / Animator / Level Designer | 040 190 4497 / pedro.pekkanen@gmail.com    |
-| Mikko Paappanen       | Sound Engineer / Programmer            | 040 588 8115 / mikko_paappanne@hotmail.com |
+| Mikko Paappanen       | Sound Engineer / Programmer            | 040 588 8115 / mikko_paappanen@hotmail.com |
 | Vesa Kivistö          | Programmer                             | 040 751 0037 / kivisto.vesku@gmail.com     |
 | Patrick Plieschnegger | Programmer / Designer                  | 046 956 8592 / patrick@plieschnegger.com   |
+
+## Project Supervisors
+
+As this project is a part of game development course at JAMK, the teachers of this course work as project supervisors. They are ready to assist the project group so the project doesn't get stuck and they can check that the documents meet the requirements set to them.
 
 ## Communication
 
 Communication between team members will be carried out mainly via meetings during and after lectures. Outside lectures communication is done mainly via team's own Slack channel and WhatsApp group.
-
-## Project phases
 
 ## Risk management
 
