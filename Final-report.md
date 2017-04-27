@@ -59,12 +59,18 @@ After all we believe we build a solid footing for game to be build, if the proje
 
 We have worked very hard for this game were all developers delivered on what they needed to do. We had strong teamwork with clear assignments per team member where you could ask help from anyone. We had good project management with Trello for our task management and GitHub for version control and documents. We also used Google Drive to ensure we all had access to most assets delivered by Emmi for graphics and for sounds composed by Mikko.
 
-We believe all of our team members learned a lot from this project even taking into consideration the short timeline. We all learned how games are build using modern tools and how Unity works. We still have a lot to learn about the game development but we still have a good starting point and basic knowledge about the subject and Unity and its features.
+We believe all of our team members learned a lot from this project even taking into consideration the short timeline. We all learned how games are build using modern tools and how Unity works. We still have a lot to learn about the game development but we still have a good starting point and basic knowledge about the subject, as well as Unity and its features.
 
 We think all of our team members have worked evenly and have been trustworthy throughout the project. This said we suggest a grade of **Fill this** and we believe this is a realistic evaluation based on the subject and the requirements of the Game Development -course.
 
 ## Continuation plan
 
-"what shall you do next (new platforms, levels etc."
+Continued development would be the wisest to start from fixing bugs and polishing the very key mechanics of the game, such as refining movement and combat, to ensure the core loop of the game is as fluid and entertaining as possible.
+
+Seeing as a lot content and features were cut from the final version of the game's demo, adding them to the game would be a prime spot to continue development. Adding content would require the production of assets and programming for additional enemies (spritesheets, animations, AI, sound effects), different environments (tilesets, different lighting, different music) more weapons (sprites, inventory icons) and items. 
+
+Adding the originally planned player two would be a big step towards the group's original vision of a co-operative dungeon crawler. This would require producing a number of things - implementing the control scheme, movement and actions of the second player, making sprites, and designing the mechanics for the p2 gameplay. Making the gameplay elements will require major additions to the game world - as p2 was originally designed as a support-type character with no combat ability of its own - so that there's always something to do for both players. This would likely include the originally planned puzzle mechanics, e.g. p2 using their abilities to help p1 reach a spot they can't get to alone, fetch or activate a distant item, or distract enemies. This would obviously require a lot of programming work as well as a bunch of new assets. 
+
+Implementing all-new features, such as weapon durability, loot & treasure, level-up system, floor progression & bosses would bring a lot more to the game, but as mentioned with other planned implementations, would require monumental programming and asset work.
 
 The original idea for a sound system that would react to the player's choices remains a good idea, and it will be worked on during the future. It isn't yet decided where and how, but the idea is highly interesting to develop.
