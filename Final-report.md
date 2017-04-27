@@ -31,6 +31,12 @@ While our project did not have strong management skills, everybody in the team h
 
 Furthermore, a strong common vision of the game helped us finishing the prototype without a high amount of planning.
 
+## What went wrong
+None of us had any experience with unity and most did not have a strong programming background. For a long time we had to learn only the basics of unity and only made minimal progress.
+
+Because Unity was such a new environment it was difficult to plan the upcoming tasks. Often, the expected time for finishing a task was wrong which had a high impact on the schedule of our game.
+On top of this, everybody was consumed by finishing his part and mot the time only a part of the team was together. This all lead to poor documentation and little planning.
+
 ## Improvement suggestions
 
 "for yourselves and for this course"
