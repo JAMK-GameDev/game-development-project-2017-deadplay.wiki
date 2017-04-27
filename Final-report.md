@@ -35,7 +35,7 @@ Furthermore, a strong common vision of the game helped us finishing the prototyp
 None of us had any experience with unity and most did not have a strong programming background. For a long time we had to learn only the basics of unity and only made minimal progress.
 
 Because Unity was such a new environment it was difficult to plan the upcoming tasks. Often, the expected time for finishing a task was wrong which had a high impact on the schedule of our game.
-On top of this, everybody was consumed by finishing his part and mot the time only a part of the team was together. This all lead to poor documentation and little planning.
+On top of this, everybody was consumed by finishing his part and mot the time only a part of the team was together. This all lead to poor documentation and little planning. Weekly sprint reviews on either Monday or Friday would have helped with planning.
 
 ## Improvement suggestions
 
@@ -49,7 +49,7 @@ We would have wanted to add the planned player two to the game for the co-operat
 
 We would wanted to also improve some animations and make more maps to play the game.
 
-The project could've have reached at least some of our original goals if the course had more time, for instance, from January until May.
+The project could've have reached at least some of our original goals if the course had more time, for instance, from January until May. At first the 6 weeks felt enough for the game project, but suddenly a large amount of that time went to other things. 
 
 ## Self-Evaluation
 
