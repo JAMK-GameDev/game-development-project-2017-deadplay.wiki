@@ -65,7 +65,7 @@ We think all of our team members have worked evenly and have been trustworthy th
 
 ## Continuation plan
 
-Continued development would be the wisest to start from fixing bugs and polishing the very key mechanics of the game, such as refining movement and combat, to ensure the core loop of the game is as fluid and entertaining as possible.
+Continued development would be wisest to start from fixing bugs and polishing the very key mechanics of the game, such as refining movement and combat, to ensure the core loop of the game is as fluid and entertaining as possible.
 
 Seeing as a lot content and features were cut from the final version of the game's demo, adding them to the game would be a prime spot to continue development. Adding content would require the production of assets and programming for additional enemies (spritesheets, animations, AI, sound effects), different environments (tilesets, different lighting, different music) more weapons (sprites, inventory icons) and items. 
 
