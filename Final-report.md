@@ -26,6 +26,11 @@ For any creative work with sounds, you need to start working when you have a pro
 
 We had some communication problems were two developer were working on the same features which used little but still some resources. We learned that communication with the development team is critical and the role of Producer is massively important for the success of the project. The support for team members given by good organisation and communication ensures good footing for sable project.
 
+## What went right
+While our project did not have strong management skills, everybody in the team had  high self discipline and worked on the parts of the game that still needed to be finished.
+
+Furthermore, a strong common vision of the game helped us finishing the prototype without a high amount of planning.
+
 ## Improvement suggestions
 
 "for yourselves and for this course"
