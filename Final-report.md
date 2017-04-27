@@ -66,3 +66,5 @@ We think all of our team members have worked evenly and have been trustworthy th
 ## Continuation plan
 
 "what shall you do next (new platforms, levels etc."
+
+The original idea for a sound system that would react to the player's choices remains a good idea, and it will be worked on during the future. It isn't yet decided where and how, but the idea is highly interesting to develop.
