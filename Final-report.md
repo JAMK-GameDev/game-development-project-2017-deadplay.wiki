@@ -19,18 +19,36 @@ We learned that most animations should be controlled with one animation controll
 
 The structure of code with high-hierarchy and object-oriented approach was very helpful and allowed for easy access to GameObjects with programming. This also allowed for ease of implementing new features to the game, say if the development would / will continue later on. We learned that good documentation and planning helps with the development work.
 
-We had some communication problems were two developer were working on the same features which used little but still some resources. We learned that communication with the development team is critical and the role of Producer is massively important for the success of the project. The support for team members given by good organisation and communication ensures good footing for sable project.
-
 ### Sound Design
 For any creative work with sounds, you need to start working when you have a proper vision of what the game would look like. This way your sounds have a better connection to the game, as they don't feel detached from the visual art style. Of course, with the short amount of time that the project had, this way of working couldn't be properly implemented.
+
+### Project management
+
+We had some communication problems were two developer were working on the same features which used little but still some resources. We learned that communication with the development team is critical and the role of Producer is massively important for the success of the project. The support for team members given by good organisation and communication ensures good footing for sable project.
 
 ## Improvement suggestions
 
 "for yourselves and for this course"
 
+We would improve the features implemented in the game if there were more time given. The combat system works as of now, but we would improve it for more refined experience with also spells and other magic attacks to support the plain old melee combat.
+
+We would improve the inventory system to support pick-ups of weapons, health pickups and other valuables. As of now the game supports key pickups which can be used to open gates, and the weapons are stored in the inventory as the game starts.
+
+We would wanted to add the planned player two to the game for the co-operative gameplay which would have given us a change to make the game more interesting with some elements to require the coop gameplay to move forward in the game. As the given timeline for the project was very strict, this was something we could not implement.
+
+We would wanted to also improve some animations and make more maps to play the game.
+
 ## Self-Evaluation
 
 "grade for the project group and, if you want to emphasize the effort of someone or for some other reason to divide the grade, personal grade suggestions"
+
+After all we believe we build a solid footing for game to be build, if the project would continue onward. There is a core loop where player can lose and win, which meets the requirements for game prototype. Although the core loop is in the game, we believe the game don't meet the requirements for MVP.
+
+We have worked very hard for this game were all developers delivered on what they needed to do. We had strong teamwork with clear assignments per team member where you could ask help from anyone. We had good project management with Trello for our task management and GitHub for version control and documents. We also used Google Drive to ensure we all had access to most assets delivered by Emmi for graphics and for sounds composed by Mikko.
+
+We believe all of our team members learned a lot from this project even taking into consideration the short timeline. We all learned how games are build using modern tools and how Unity works. We still have a lot to learn about the game development but we still have a good starting point and basic knowledge about the subject and Unity and its features.
+
+We think all of our team members have worked evenly and have been trustworthy throughout the project. This said we suggest a grade of **Fill this** and we believe this is a realistic evaluation based on the subject and the requirements of the Game Development -course.
 
 ## Continuation plan
 
