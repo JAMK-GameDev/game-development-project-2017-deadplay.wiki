@@ -1,6 +1,6 @@
 # Final report, Morbituarity, Deadplay
 
-This is a page dedicated for the final report of Morbituarity the game.
+This is a page dedicated for the final report of Morbituary the game.
 
 ## Lessons learned - Post-Mortem
 
@@ -24,7 +24,7 @@ For any creative work with sounds, you need to start working when you have a pro
 
 ### Project management
 
-We had some communication problems were two developer were working on the same features which used little but still some resources. We learned that communication with the development team is critical and the role of Producer is massively important for the success of the project. The support for team members given by good organisation and communication ensures good footing for sable project.
+We had some communication problems where two developer were working on the same features which used little but still some resources. We learned that communication with the development team is critical and the role of Producer is massively important for the success of the project. The support for team members given by good organisation and communication ensures good footing for sable project.
 
 ## What went right
 While our project did not have strong management skills, everybody in the team had  high self discipline and worked on the parts of the game that still needed to be finished.
@@ -41,13 +41,15 @@ On top of this, everybody was consumed by finishing his part and mot the time on
 
 "for yourselves and for this course"
 
-We would improve the features implemented in the game if there were more time given. The combat system works as of now, but we would improve it for more refined experience with also spells and other magic attacks to support the plain old melee combat.
+We would improve the features implemented in the game if there were more time given. The combat system works as of now, but we would improve it for more refined experience with also spells and other magic attacks to support the plain old melee combat. The finished prototype doesn't have a lot of sound effects for the gameplay, so those would need to be added in order to make the game more fun. 
 
 We would improve the inventory system to support pick-ups of weapons, health pickups and other valuables. As of now the game supports key pickups which can be used to open gates, and the weapons are stored in the inventory as the game starts.
 
-We would wanted to add the planned player two to the game for the co-operative gameplay which would have given us a change to make the game more interesting with some elements to require the coop gameplay to move forward in the game. As the given timeline for the project was very strict, this was something we could not implement.
+We would have wanted to add the planned player two to the game for the co-operative gameplay, which would have given us a change to make the game more interesting with some elements to require the coop gameplay to move forward in the game. As the given timeline for the project was very strict, this was something we could not implement.
 
 We would wanted to also improve some animations and make more maps to play the game.
+
+The project could've have reached at least some of our original goals if the course had more time, for instance, from January until May.
 
 ## Self-Evaluation
 
