@@ -7,7 +7,7 @@ This is a page dedicated for the final report of Morbituarity the game.
 "what did you learn, what went wrong, what went right => best practices"
 
 ### Unity
-Unity offers a lot of documentation/tutorials for learning. These were useful when working with any problems that might have been in the way.
+Unity offers a lot of documentation and tutorials for learning. These were useful when working with any problems that might have been in the way.
 
 ### Sound Design
 For any creative work with sounds, you need to start working when you have a proper vision of what the game would look like. This way your sounds have a better connection to the game, as they don't feel detached from the visual art style. Of course, with the short amount of time that the project had, this way of working couldn't be properly implemented.
