@@ -4,8 +4,6 @@ This is a page dedicated for the final report of Morbituary the game.
 
 ## Lessons learned - Post-Mortem
 
-"what did you learn, what went wrong, what went right => best practices"
-
 ### Unity
 Unity offers a lot of documentation and tutorials for learning. These were useful when working with any problems that might have been in the way.
 
@@ -39,8 +37,6 @@ On top of this, everybody was consumed by finishing his part and mot the time on
 
 ## Improvement suggestions
 
-"for yourselves and for this course"
-
 We would improve the features implemented in the game if there were more time given. The combat system works as of now, but we would improve it for more refined experience with also spells and other magic attacks to support the plain old melee combat. The finished prototype doesn't have a lot of sound effects for the gameplay, so those would need to be added in order to make the game more fun. 
 
 We would improve the inventory system to support pick-ups of weapons, health pickups and other valuables. As of now the game supports key pickups which can be used to open gates, and the weapons are stored in the inventory as the game starts.
@@ -53,15 +49,13 @@ The project could've have reached at least some of our original goals if the cou
 
 ## Self-Evaluation
 
-"grade for the project group and, if you want to emphasize the effort of someone or for some other reason to divide the grade, personal grade suggestions"
-
 After all we believe we build a solid footing for game to be build, if the project would continue onward. There is a core loop where player can lose and win, which meets the requirements for game prototype. Although the core loop is in the game, we believe the game don't meet the requirements for MVP.
 
 We have worked very hard for this game were all developers delivered on what they needed to do. We had strong teamwork with clear assignments per team member where you could ask help from anyone. We had good project management with Trello for our task management and GitHub for version control and documents. We also used Google Drive to ensure we all had access to most assets delivered by Emmi for graphics and for sounds composed by Mikko.
 
 We believe all of our team members learned a lot from this project even taking into consideration the short timeline. We all learned how games are build using modern tools and how Unity works. We still have a lot to learn about the game development but we still have a good starting point and basic knowledge about the subject, as well as Unity and its features.
 
-We think all of our team members have worked evenly and have been trustworthy throughout the project. This said we suggest a grade of **Fill this** and we believe this is a realistic evaluation based on the subject and the requirements of the Game Development -course.
+We think all of our team members have worked evenly and have been trustworthy throughout the project. This said we suggest a grade of 4 and we believe this is a realistic evaluation based on the subject and the requirements of the Game Development -course.
 
 ## Continuation plan
 
